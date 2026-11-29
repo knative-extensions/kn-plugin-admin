@@ -14,7 +14,7 @@ require (
 	k8s.io/apimachinery v0.35.7
 	k8s.io/client-go v0.35.7
 	knative.dev/client/pkg v0.0.0-20260729124858-e411e8847500
-	knative.dev/hack v0.0.0-20260428014158-b2a37f1b6e7b
+	knative.dev/hack v0.0.0-20261120143359-8705cd5af80b
 	knative.dev/networking v0.0.0-20260727162500-c7a7b772cac9
 	knative.dev/serving v0.50.0
 )
