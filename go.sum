@@ -328,8 +328,8 @@ knative.dev/networking v0.0.0-20261130011615-7a61f29f5033 h1:w0i4GnpDt3OAzGIX+jv
 knative.dev/networking v0.0.0-20261130011615-7a61f29f5033/go.mod h1:cusgSrTus1CtRHG0n48KVSeQjUkMnlt23Izl1duerKI=
 knative.dev/pkg v0.0.0-20261128164606-138f16908f04 h1:MkiWZIrEUH5NpoBkgdp5xxqncslT0KAgXOQyskWgd64=
 knative.dev/pkg v0.0.0-20261128164606-138f16908f04/go.mod h1:4FW3fLOhaPd+jTbD9iUjuzi0B5TIRMvMIf1B5PE8fR8=
-knative.dev/serving v0.51.1-0.20261129192312-765a8351b65d h1:crL5MaczrHuC5M3X2Y5c60LETbP4jWvfXMr3FKA2zQ0=
-knative.dev/serving v0.51.1-0.20261129192312-765a8351b65d/go.mod h1:ifEZtWXAtPr2S+V+IdXjr4l1drqL5Dcpa6ylpvh72/I=
+knative.dev/serving v0.51.1-0.20261201061124-a3edf7b7e87a h1:1FY6L43efldtI5RKfQ/dekfNH6S1Jcj79am0fLMZFoI=
+knative.dev/serving v0.51.1-0.20261201061124-a3edf7b7e87a/go.mod h1:Dk2UgXqdjD6qnNkkvV0XOMfqf7OacBeFwG8jsvKNBP8=
 sigs.k8s.io/gateway-api v1.5.0 h1:duoo14Ky/fJXpjpmyMISE2RTBGnfCg8zICfTYLTnBJA=
 sigs.k8s.io/gateway-api v1.5.0/go.mod h1:GvCETiaMAlLym5CovLxGjS0NysqFk3+Yuq3/rh6QL2o=
 sigs.k8s.io/json v0.0.0-20250730193827-2d320260d730 h1:IpInykpT6ceI+QxKBbEflcR5EXP7sU1kvOlxwZh5txg=
