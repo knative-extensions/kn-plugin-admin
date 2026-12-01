@@ -16,7 +16,7 @@ require (
 	knative.dev/client/pkg v0.0.0-20261110135620-8f0ac119c59f
 	knative.dev/hack v0.0.0-20261126142104-562bef61fc20
 	knative.dev/networking v0.0.0-20261130011615-7a61f29f5033
-	knative.dev/serving v0.51.1-0.20261129192312-765a8351b65d
+	knative.dev/serving v0.51.1-0.20261201061124-a3edf7b7e87a
 )
 
 require (
